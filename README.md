@@ -36,9 +36,9 @@ Full-Stack Developer | Laravel & React
   <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" alt="Python" />
 </p>
 <p align="center">
-   <a href="https://go-skill-icons.vercel.app/">
+   <a href="https://skillicons.dev/">
     <!-- Languages & Styling -->
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=c,cs,go,ts,css,sass,tailwindcss" alt="Languages & Styling" /><br />
+    <img src="https://skillicons.dev/icons?i=c,cs,go,ts,css,sass,tailwindcss" alt="Languages & Styling" /><br />
    </a>
 </p>
 
@@ -49,9 +49,9 @@ Full-Stack Developer | Laravel & React
   <img src="https://img.shields.io/badge/Codeigniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
 </p>
 <p align="center">
-  <a href="https://go-skill-icons.vercel.app/">   
+  <a href="https://skillicons.dev/">   
     <!-- Frameworks & Build Tools -->
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,vuejs,nuxtjs,vite,electron" alt="Frameworks & Build Tools" /><br />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,vuejs,nuxtjs,vite,electron" alt="Frameworks & Build Tools" /><br />
   </a>
 </p>
 
@@ -61,9 +61,9 @@ Full-Stack Developer | Laravel & React
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 <p align="center">
-  <a href="https://go-skill-icons.vercel.app/">
+  <a href="https://skillicons.dev/">
     <!-- Databases & BaaS -->
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=sqlite,supabase,turso" alt="Databases & BaaS" /><br />
+    <img src="https://skillicons.dev/icons?i=sqlite,supabase,turso" alt="Databases & BaaS" /><br />
   </a>
 </p>
 
@@ -83,10 +83,10 @@ Full-Stack Developer | Laravel & React
   <img src="https://img.shields.io/badge/Xampp-F37623?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
 </p>
 <p align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=sqlite,supabase,turso" alt="Databases & BaaS" /><br />
+  <a href="https://skillicons.dev/">
+    <img src="https://skillicons.dev/icons?i=sqlite,supabase,turso" alt="Databases & BaaS" /><br />
     <!-- DevOps, Tools, AI & IoT -->
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=git,docker,kubernetes,vscode,gemini,arduino,opensource" alt="DevOps, Tools, AI & IoT" />
+    <img src="https://skillicons.dev/icons?i=git,docker,kubernetes,vscode,gemini,arduino,opensource" alt="DevOps, Tools, AI & IoT" />
   </a>
 </p>
 <h3 align="center">Design & Creative</h3>
